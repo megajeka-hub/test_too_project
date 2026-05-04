@@ -1,0 +1,15 @@
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\AdminLoadPrices.exe.config
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\AdminLoadPrices.exe
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\EPPlus.dll
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\Microsoft.IO.RecyclableMemoryStream.dll
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\EPPlus.xml
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\bin\x86\Release\Microsoft.IO.RecyclableMemoryStream.xml
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.Form1.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.Form2.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.Help.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.Properties.Resources.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.SrForm3.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.Users_1.resources
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.csproj.GenerateResource.Cache
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.exe
+E:\AgEOrder\AdminLoadPrices\AdminLoadPrices\obj\x86\Release\AdminLoadPrices.csprojResolveAssemblyReference.cache
